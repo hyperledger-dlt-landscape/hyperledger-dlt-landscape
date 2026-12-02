@@ -1955,6 +1955,12 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/stellar-development-foundation
           - item:
+            name: Succinct (member)
+            homepage_url: https://succinct.xyz/
+            logo: succinct_member.svg
+            description: Succinct builds zero-knowledge infrastructure that proves what’s real—bringing verifiable computation and content authenticity to AI, media, and digital systems.
+            crunchbase: https://www.crunchbase.com/organization/succinct
+          - item:
             name: Sui (member)
             homepage_url: https://sui.io/
             logo: sui_member.svg
