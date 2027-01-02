@@ -1415,15 +1415,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/applied-blockchain
           - item:
-            name: BONbLOC Inc (member)
-            homepage_url: https://bonbloc.com/
-            logo: bonbloc_inc_member.svg
-            description: BONbLOC is a blockchain software company that focuses on corporate and government solutions.
-            crunchbase: https://www.crunchbase.com/organization/bonbloc
-            twitter: https://twitter.com/BonblocT
-            extra:
-              linkedin_url: https://www.linkedin.com/company/bonbloc
-          - item:
             name: BrBPO (member)
             homepage_url: https://brbpo.com.br/
             logo: brbpo_member.svg
@@ -1450,14 +1441,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/chainlink-labs
             extra:
               linkedin_url: https://www.linkedin.com/company/chainlink-labs
-          - item:
-            name: Cheesecake Labs (member)
-            homepage_url: https://cheesecakelabs.com/
-            logo: cheesecake_labs_member.svg
-            description: Cheesecake Labs is a software design and engineering company specializing in mobile and web development, offering Full Stack Web & Mobile Development, UX/UI Design, and Strategy & Consulting with a focus on collaborative product development.
-            crunchbase: https://www.crunchbase.com/organization/cheesecake-labs-2
-            extra:
-              linkedin_url: https://www.linkedin.com/company/cheesecake-labs
           - item:
             name: China Systems Holdings Limited (member)
             homepage_url: https://chinasystems.com/
@@ -1491,11 +1474,6 @@ landscape:
             description: 'Cosmos: The Internet of Blockchains develops an expansive ecosystem of interoperable and sovereign blockchain applications and services designed to facilitate a decentralized future through the concept of the Interchain.'
             crunchbase: https://www.crunchbase.com/organization/cosmos-network
           - item:
-            name: DABCo Ltd (member)
-            homepage_url: https://pairpoint.io/
-            logo: dabco_ltd_member.svg
-            description: Pairpoint, as a digital asset broker, simplifies the Economy of Things, enabling secure data sharing, autonomous transactions, and trusted communications.
-          - item:
             name: Data Storage Research, LLC d/b/a DSR Corporation (member)
             homepage_url: https://dsr-corporation.com/
             logo: data_storage_research_llc_d_b_a_dsr_corporation_member.svg
@@ -1527,15 +1505,6 @@ landscape:
             twitter: https://twitter.com/Damldriven
             extra:
               linkedin_url: https://www.linkedin.com/company/digitalassetcom
-          - item:
-            name: Energy Web Foundation (member)
-            homepage_url: https://energyweb.org/
-            logo: energy_web_foundation_member.svg
-            description: 'Global nonprofit Energy Web (EW) is accelerating a low-carbon, customer-centric electricity system by unleashing the potential of #blockchain tech.'
-            crunchbase: https://www.crunchbase.com/organization/energy-web-foundation
-            twitter: https://twitter.com/energywebx
-            extra:
-              linkedin_url: https://www.linkedin.com/company/energy-web-foundation
           - item:
             name: Espeo Software (member)
             homepage_url: https://espeo.eu/
@@ -1575,11 +1544,6 @@ landscape:
             logo: ethsystems_member.svg
             description: EthSystems helps institutions move on-chain with privacy that's performant, secure, usable, and accessible, disclosing only what the rules require.
             crunchbase: https://www.crunchbase.com/organization/ethsystems
-          - item:
-            name: Exponential Science (member)
-            homepage_url: https://exp.science/
-            logo: exponential_science_member.svg
-            description: Exponential Science is a not-for-profit foundation that accelerates the safe and widespread adoption of emerging digital technologies such as blockchain (DLT), artificial intelligence (AI) and other emerging technologies. The foundation consists of researchers who turn fundamental science into new ventures and discoveries and facilitate collaboration across academia, industry, and governments.
           - item:
             name: Fairsquarelab (member)
             homepage_url: https://fairsquarelab.com/
@@ -1651,12 +1615,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/hashgraph
           - item:
-            name: Hashlock (member)
-            homepage_url: https://hashlock.com/
-            logo: hashlock_member.svg
-            description: Hashlock specializes in providing comprehensive smart contract audits and blockchain security services, ensuring robust cybersecurity measures for web3 applications and multi-chain blockchain architectures
-            crunchbase: https://www.crunchbase.com/organization/hashlock
-          - item:
             name: Hitachi, Ltd. (member)
             homepage_url: https://hitachi.com/
             logo: hitachi_ltd_member.svg
@@ -1686,15 +1644,6 @@ landscape:
             twitter: https://twitter.com/IDSSOFT
             extra:
               linkedin_url: https://www.linkedin.com/company/information-data-systems
-          - item:
-            name: IntellectEU (member)
-            homepage_url: https://intellecteu.com/
-            logo: intellecteu_member.svg
-            description: '- International technology company  - SWIFT Integration Partner  - Founding member of Linux Foundation’s Hyperledger  - IBM Partner for Blockchain implementations  - Expertise: financial integration; middleware; DLT development  - 10+ years of financia...'
-            crunchbase: https://www.crunchbase.com/organization/intellecteu
-            twitter: https://twitter.com/IntellectEU
-            extra:
-              linkedin_url: https://www.linkedin.com/company/intellecteu
           - item:
             name: Interchain Siftung (member)
             homepage_url: https://interchain.io/
@@ -1728,28 +1677,6 @@ landscape:
             twitter: https://twitter.com/iobuilders
             extra:
               linkedin_url: https://www.linkedin.com/company/iobuilders
-          - item:
-            name: IOG Singapore Pte. Ltd (member)
-            homepage_url: https://iohk.io/
-            logo: iog_singapore_pte_ltd_member.svg
-            description: |-
-              Overview
-              Input Output HK is a research and development company and industry leader in the fields of cryptography and distributed systems. Since the company was founded in 2014 it has pioneered new territory in blockchain research, advancing industry knowledge with the work produced by its global team of cryptographers and researchers. A growing network of academic partnerships supports its research and the Blockchain Technology Laboratory at the University of Edinburgh serves as the global headquarters for its university collaborations. 
-
-              With its twin pillars of research and development, Input Output aims to shorten the time between academic research and its application in industry, while  supporting the education of students who will contribute to the future of the area. All the work Input Output produces is open source and patent-free.
-
-              The company is incorporated in Hong Kong and has a global presence, with now about 70 workers based around the world, including in Japan; the US, the UK, Russia; Latvia; Ukraine and Argentina.
-
-              Website http://iohk.io 
-              Industry Computer Software 
-              Company size 51-200 employees 
-              Type Privately Held 
-              Founded 2014 
-              Specialties Blockchain, Cryptocurrency, Research, Development, Consultancy, and Education
-            crunchbase: https://www.crunchbase.com/organization/input-output
-            twitter: https://twitter.com/InputOutputHK
-            extra:
-              linkedin_url: https://www.linkedin.com/company/input-output-global
           - item:
             name: Japan Securities Clearing Corporation (JSCC) (member)
             homepage_url: https://www.jpx.co.jp/jscc/en/
@@ -1817,6 +1744,11 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/mediconcen
           - item:
+            name: Midnight Foundation (member)
+            homepage_url: https://midnight.foundation/
+            logo: midnight_foundation_member.svg
+            description: Midnight Foundation is dedicated to advancing a fourth generation blockchain network designed for secure, compliant, and private decentralized applications, while also supporting a global community of developers, creators, and privacy advocates in buil...
+          - item:
             name: Nethermind (member)
             homepage_url: https://nethermind.io/
             logo: nethermind_member.svg
@@ -1860,12 +1792,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/partior
           - item:
-            name: Polygon Labs Services (Switzerland) AG (member)
-            homepage_url: https://polygon.technology/
-            logo: polygon_labs_services_switzerland_ag_member.svg
-            description: Polygon is a blockchain technology company that provides a scalable solution for building and scaling decentralized applications and projects on Ethereum, the world's largest blockchain ecosystem.
-            crunchbase: https://www.crunchbase.com/organization/polygontechnology
-          - item:
             name: Print2Block Inc. (member)
             homepage_url: https://docchain.io/
             logo: print2block_inc_member.svg
@@ -1886,14 +1812,6 @@ landscape:
             homepage_url: https://rayls.com/
             logo: rayls_foundation_member.svg
           - item:
-            name: SDAX Exchange Pte Ltd (member)
-            homepage_url: https://sdax.co/
-            logo: sdax_exchange_pte_ltd_member.svg
-            description: SDAX operates as a regulated investment platform that provides institutional, accredited, and retail investors with access to a curated selection of tokenized securities, focusing on real estate, ESG, and impactful investment opportunities while facili...
-            crunchbase: https://www.crunchbase.com/organization/sdax
-            extra:
-              linkedin_url: https://www.linkedin.com/company/sdax
-          - item:
             name: SEIYAJ TECH (member)
             homepage_url: https://seiyaj.com/
             logo: seiyaj_tech_member.svg
@@ -1908,6 +1826,11 @@ landscape:
             twitter: https://twitter.com/silentauth
             extra:
               linkedin_url: https://www.linkedin.com/company/silencelaboratories
+          - item:
+            name: Solana Foundation (member)
+            homepage_url: https://solana.org/
+            logo: solana_foundation_member.svg
+            description: The Solana Foundation is a non-profit organization based in Zug, Switzerland, focused on decentralization, growth, and security of the Solana network. They aim to make the Solana protocol the most censorship-resistant network globally, contributing to ...
           - item:
             name: SOOHO.IO (member)
             homepage_url: https://sooho.io/
@@ -1967,14 +1890,19 @@ landscape:
             description: 'Sui: Revolutionizing digital asset ownership with Web3 benefits and Web2 ease, offering speed, low fees, and security for individuals and creators.'
             crunchbase: https://www.crunchbase.com/organization/sui-foundation
           - item:
-            name: SWIFT, INC. (member)
+            name: SWIFT SC (member)
             homepage_url: https://swift.com/
-            logo: swift_inc_member.svg
+            logo: swift_sc_member.svg
             description: SWIFT is a global member-owned cooperative and the worlds leading provider of secure financial messaging services. The company provides their community with a platform for messaging, standards for communicating and they offer products and services to facilitate access and integration; identification, analysis and financial crime compliance. SWIFT's messaging platform, products and services connect more than 11,000 banking and securities organisations, market infrastructures and corporate customers in more than 200 countries and territories, enabling them to communicate securely and exchange standardised financial messages in a reliable way. As their trusted provider, they facilitate global and local financial flows, support trade and commerce all around the world; they relentlessly pursue operational excellence and continually seek ways to lower costs, reduce risks and eliminate operational inefficiencies. Headquartered in Belgium, SWIFTs international governance and oversight reinforces the neutral, global character of its cooperative structure. SWIFTs global office network ensures an active presence in all the major financial centres.
             crunchbase: https://www.crunchbase.com/organization/swift
             twitter: https://twitter.com/swiftcommunity
             extra:
               linkedin_url: https://www.linkedin.com/company/swift
+          - item:
+            name: TACEO (member)
+            homepage_url: https://taceo.io/
+            logo: taceo_member.svg
+            description: TACEO provides a cryptographic network and tools that facilitate collaborative computation on encrypted data, leveraging the strengths of Multiparty Computation and Zero Knowledge Proofs to enable controlled access to previously inaccessible data while...
           - item:
             name: Tata Consultancy Services Limited (member)
             homepage_url: https://tcs.com/
@@ -1998,50 +1926,6 @@ landscape:
             logo: vana_inc_member.svg
             description: Vana is open data infrastructure for human-grounded AI. Human data moves under the permission of the person it belongs to, with a record.
             crunchbase: https://www.crunchbase.com/organization/toca-4c9d
-          - item:
-            name: Walmart Inc. (member)
-            homepage_url: https://walmart.com/
-            logo: walmart_inc_member.svg
-            description: WalMart is a multinational retailing corporation offering a range of products through their retail stores, websites, and through their mobile devices. Each week, over 260 million customers and members visit their stores under 59 banners in 28 countries and eCommerce websites in 11 countries. Walmart continues to be a leader in sustainability, corporate philanthropy, and employment opportunity.
-            crunchbase: https://www.crunchbase.com/organization/walmart-labs
-            twitter: https://twitter.com/Walmart
-            extra:
-              linkedin_url: https://www.linkedin.com/company/sam%27s-club
-          - item:
-            name: Wanchain (member)
-            homepage_url: https://wanchain.org/
-            logo: wanchain_member.svg
-            description: |-
-              About us
-              Wanchain is a unique public blockchain with inter-chain transactions and privacy protection.  Wanchain has its own protocol for inter-chain transactions, which is based on locked account and threshold signature. With it, wanchain can support multi-assets trading.
-
-              Recent updateSee all See all recent updates
-              Image accompanying recent update
-              Wanchain 2.0 & WanLabs Meetup Beijing – Wanchain Foundation – Medium
-
-              medium.com
-
-              19 Likes
-              Company details
-              Website
-              https://www.wanchain.org
-              Headquarters
-              Singapore, Singapore
-
-              Year founded
-              2017
-
-              Company type
-              Nonprofit
-
-              Company size
-              11-50 employees
-              Specialties
-              blockchain, Cryptocurrencies, cross-chain, decentralization, wanchain, ethereum, and bitcoin
-            crunchbase: https://www.crunchbase.com/organization/wanchain
-            twitter: https://twitter.com/wanchain_org
-            extra:
-              linkedin_url: https://www.linkedin.com/company/wanchain
           - item:
             name: Wells Fargo Bank, N.A. (member)
             homepage_url: https://wellsfargo.com/
